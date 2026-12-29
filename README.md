@@ -1,2 +1,17 @@
-# charity-education-platform
-基于 Spring Boot 的公益助学信息匹配平台
+# 公益助学信息匹配平台
+
+面向家长/老师、志愿者与管理员的助学信息匹配平台：家长或老师代发文具、书籍等需求，管理员审核后由志愿者认领，双方通过站内聊天沟通，平台统一管理学习资源。
+
+## 技术栈
+Spring Boot、Spring MVC、MyBatis、MySQL、Redis、JWT、WebSocket、Maven、HTML/CSS/JavaScript、Vue、Element UI
+
+## 核心功能
+- JWT 登录认证与角色权限校验（管理员 / 志愿者 / 家长·老师）
+- 需求发布与管理员审核、志愿者认领匹配
+- WebSocket 站内实时聊天
+- 学习资源管理与文件上传
+- Redis 缓存热点查询数据并设置过期时间
+- 管理员账号管理与平台数据统计
+
+## 项目说明
+独立完成需求拆分、数据库表设计、后端接口开发与前后端联调测试。
